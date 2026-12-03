@@ -1,6 +1,6 @@
 # ASCII/ANSI Art Editor
 
-*Vibe‑coded* to the core, this project is a labor of love for ASCII and ANSI art. It brings a personal, aesthetically‑pleasing touch to your command‑line interface, turning ordinary terminals into vibrant canvases.
+_Vibe‑coded_ to the core, this project is a labor of love for ASCII and ANSI art. It brings a personal, aesthetically‑pleasing touch to your command‑line interface, turning ordinary terminals into vibrant canvases.
 
 ## Why this exists
 
@@ -14,24 +14,26 @@ A lightweight, **web‑based** ASCII/ANSI art editor that runs entirely in the b
 
 While it supports ASCII and ANSI characters, the core focus is on **Braille art**, which offers a higher‑resolution, more expressive way to create CLI graphics.
 
-
 ## Contributing
 
 This is an open project. Feel free to clone the repo, add features, fix bugs, or improve the design. All contributions are welcome!
 
 ---
+
 ## Launching the Editor
 
 ```bash
+# Make sure node is installed https://nodejs.org/en/download
 # Clone the repository (if you haven't already)
-git clone https://github.com/yourusername/ascii_art_editor.git
-cd ascii_art_editor
+git clone https://github.com/royaad/ansi-art-editor
 
-# Install dependencies (if any)
-npm install   # or pip install -r requirements.txt
+cd ansi_art_editor
+
+# Install dependencies
+npm install
 
 # Run the editor
-npm run dev   # or python main.py
+npm run dev
 ```
 
-*Happy creating!*
+_Happy creating!_
